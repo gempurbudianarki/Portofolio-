@@ -1,6 +1,6 @@
 @extends('layouts.portfolio')
 
-@section('title', ($profile?->full_name ?? 'Gempur Budi Anarki') . ' — Software Architect & Cybersecurity Researcher')
+@section('title', ($profile?->full_name ?? 'Gempur Budi Anarki') . ' | Software Architect & Cybersecurity Researcher')
 @section('description', $profile?->short_bio ?? 'Software Architect, Laravel Specialist & Cybersecurity Researcher')
 @section('og-image')
     @if($profile?->avatar)<meta property="og:image" content="{{ asset('storage/'.$profile->avatar) }}">@endif
