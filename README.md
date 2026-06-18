@@ -1,54 +1,55 @@
-# Gempur Budi Anarki — Personal Portfolio
-An elite, ultra-premium developer portfolio designed with a cinematic **Obsidian & Gold** aesthetic. Built with Laravel, Tailwind CSS v4, and GSAP. 
+# 🌌 Gempur Budi Anarki — Personal Portfolio
 
-No cheap templates, no spam emojis — just sheer architectural precision and clean structural layouts.
+Sebuah website portofolio kelas elit dan ultra-premium yang dirancang khusus dengan estetika sinematik **Obsidian & Gold**. Sistem ini dikembangkan menggunakan Laravel, Tailwind CSS v4, dan GSAP Engine untuk menghadirkan pengalaman visual yang mewah, responsif, dan interaktif.
+
+*Bukan template murahan, tanpa spam emoji kaku — murni presisi struktural, kode bersih, dan desain web kelas dunia.*
 
 ---
 
 ## 📸 Tampilan Visual (Screenshots)
 
-### 1. Hero Section (Parallax & Asimetris)
-Tata letak asimetris premium dengan avatar double-ring menyala, gradasi emas mewah pada nama, dan efek dynamic mouse parallax 3D interaktif pada desktop.
+### 1. Hero Section (Parallax Asimetris)
+Tata letak asimetris premium dengan avatar double-ring menyala, tipografi nama bertumpuk dengan gradasi emas mewah, serta efek pergerakan *mouse parallax 3D* interaktif pada perangkat desktop.
 ![Hero Section](./public/assets/images/hero.png)
 
 ### 2. Proyek & Repositori (Slider Kereta Api)
-Lintasan marquee horizontal otomatis (auto-scroll) yang berjalan lambat dan elegan. Sorotan kursor (hover) akan menjeda pergerakan slide secara otomatis dan mengaktifkan efek hover 3D tilt.
+Lintasan proyek horizontal otomatis (*auto-scroll marquee*) yang berjalan lambat dan elegan. Sorotan kursor (*hover*) akan menghentikan lintasan secara otomatis dan mengaktifkan efek hover glassmorphic border emas murni.
 ![Projects Section](./public/assets/images/projects.png)
 
 ### 3. Tech Stack & Keahlian (Minimalis Progress Bar)
-Progress bar modern ultra-tipis (2px) dengan efek glowing dot di ujungnya, beranimasi secara serentak per kategori kartu saat memasuki layar.
+Progress bar modern ultra-tipis (2px) dengan efek *glowing dot* emas di ujungnya. Elemen bar akan memuat secara serentak per kategori saat kontainer kartu memasuki layar kursor (*viewport*).
 ![Skills Section](./public/assets/images/skills.png)
 
 ### 4. Riwayat Pendidikan & Organisasi (Minimalist Timeline)
-Timeline minimalis modern menggunakan garis vertikal tipis emas murni dengan interactive timeline node dots.
+Timeline minimalis modern menggunakan garis vertikal tipis berwarna emas murni dengan *interactive timeline node dots* yang membesar saat kursor diarahkan ke riwayat akademik.
 ![Timeline Section](./public/assets/images/timeline.png)
 
 ---
 
-## ⚡ Fitur Utama
+## ⚡ Fitur Utama & Keunggulan Sistem
 
-- **Premium Obsidian & Gold Theme**: Skema warna gelap kelas atas yang memikat mata sejak pandangan pertama.
-- **Zero Emojis Policy**: Ikon emoji yang kaku diganti dengan kustom SVG minimalis modern untuk menjaga wibawa profesional.
-- **Dinamis GitHub Sync**: Mengambil data repositori publik secara real-time langsung dari dua akun GitHub Anda (`gempurbudianarki` & `budigempur51-source`), lengkap dengan fallback otomatis ke SQLite lokal jika koneksi terganggu.
-- **GSAP & ScrollTrigger Animations**: Animasi halus reveal section, pengisian progress bar, dan counter angka dinamis.
-- **Desktop Parallax & 3D Tilt**: Interaktivitas mendalam menggunakan pergeseran koordinat kursor mouse.
-- **Mobile Responsive**: Seluruh grid layout runtuh secara dinamis pada layar sentuh, dan 3D tilt dinonaktifkan di HP agar scroll layar sentuh berjalan lancar tanpa terganggu.
+- **Obsidian & Gold Aesthetic**: Skema warna gelap kelas atas yang memikat mata sejak pandangan pertama dengan perpaduan gradasi emas murni.
+- **Zero Emojis Policy**: Mengganti semua ikon emoji bawaan sistem dengan SVG kustom minimalis modern untuk menjaga wibawa profesional pengembang.
+- **Dinamis GitHub Sync (Dual Account)**: Mengambil data repositori publik secara real-time langsung dari dua akun GitHub Anda (`gempurbudianarki` & `budigempur51-source`), lengkap dengan fallback otomatis ke SQLite lokal jika koneksi terganggu.
+- **GSAP & ScrollTrigger Animations**: Animasi transisi reveal section, pengisian progress bar, dan counter angka dinamis yang sangat halus.
+- **Desktop Parallax & 3D Tilt**: Interaktivitas mendalam menggunakan pergeseran koordinat kursor mouse pada desktop.
+- **Mobile Responsive & Safe Scroll**: Seluruh tata letak grid mengadaptasikan ukuran layar secara dinamis pada ponsel pintar, dan efek 3D tilt dinonaktifkan di HP secara otomatis agar scroll layar sentuh berjalan lancar.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Spesifikasi
 
-- **Back-End**: PHP 8.3 / Laravel 11+ (Laravel 13 skeleton)
+- **Back-End**: PHP 8.3 / Laravel 11+ (Laravel 13 Skeleton)
 - **Front-End Styling**: Vanilla CSS & Tailwind CSS v4
 - **Animation Engine**: GSAP (GreenSock Animation Platform) & GSAP ScrollTrigger
-- **Database**: SQLite (Ringan, cepat, mandiri)
-- **Bundler**: Vite
+- **Database System**: SQLite (Ringan, cepat, mandiri)
+- **Asset Bundler**: Vite
 
 ---
 
 ## 🚀 Instalasi & Menjalankan Lokal
 
-Ikuti langkah-langkah berikut untuk menjalankan proyek di komputer lokal Anda:
+Ikuti langkah-langkah di bawah ini untuk menjalankan proyek ini di lingkungan lokal Anda:
 
 ### 1. Kloning Repositori
 ```bash
@@ -84,12 +85,12 @@ php artisan migrate:fresh --seed
 ```
 
 ### 5. Kompilasi Aset Visual (Vite Build)
-Bangun file CSS/JS Tailwind dan GSAP yang telah dioptimalkan:
+Bangun file CSS/JS Tailwind dan GSAP yang telah dioptimalkan untuk performa tinggi:
 ```bash
 npm run build
 ```
 
-### 6. Jalankan Local Server
+### 6. Jalankan Server Lokal
 Nyalakan server development Laravel:
 ```bash
 php artisan serve
@@ -99,4 +100,5 @@ Buka alamat `http://localhost:8000` atau `http://127.0.0.1:8000` pada browser An
 ---
 
 ## 🤝 Kontributor & Hak Cipta
-Dirancang dan direkayasa oleh **Gempur Budi Anarki** bersama dengan **Antigravity AI**. Hak cipta dilindungi undang-undang.
+
+Dirancang dan direkayasa sepenuhnya oleh **Gempur Budi Anarki**. Hak cipta dilindungi undang-undang.
